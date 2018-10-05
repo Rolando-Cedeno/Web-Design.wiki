@@ -1,1 +1,3 @@
-kajdlajiowd
+##  Hola soy José, tengo 15 años de edad y soy de Venezuela, me dedico a la programación y diseño web, con solo 2 meses de estudio y práctica, he aprendido una gran variedad de elementos que me han capacitado para trabajar en este campo, mi nivel de programación y diseño digamos que es nivel principiante-normal, soy autodidacta y conozco muchos lenguajes y frameworks de programación que estoy aprendiendo para desarrollar aplicaciones únicas.
+
+## Actualmente los lenguajes que conozco mejor es HTML Y CSS, estoy estudiando y practicando JavaScript para aplicarlo en los sistemas web que realizare a futuro. 
